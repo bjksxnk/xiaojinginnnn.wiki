@@ -34,3 +34,5 @@ KeYi Chen| CEO | UX designer | H | L | Be familiar with Psychology, Sociology, H
 
 # Gantt chart
 [Gant chart](https://ufile.io/nywj8wd4)
+* User acceptance tests
+[User Acceptance Tests.xlsx修改.xlsx](https://github.com/bjksxnk/xiaojinginnnn/blob/bc7795587d361aa9091d6c671c916a5a29dbc871/User%20Acceptance%20Tests.xlsx%E4%BF%AE%E6%94%B9.xlsx)
