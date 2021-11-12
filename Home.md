@@ -29,9 +29,10 @@ KeYi Chen| CEO | UX designer | H | L | Be familiar with Psychology, Sociology, H
 |4.0 Closure | Hosting | 3 years hosting |3 years | 3x100$ = 300$
 | Total |--|--|--|920$
 
-# Meeting reports
-[Meeting reports](https://sm.ms/image/XtiMLje96uWJfY4)
-
+# Meeting repots
+(https://ufile.io/2c35pz0a）
+(https://ufile.io/mhcci57m)
+(https://ufile.io/2ocewa0e)
 
 # Gantt chart
 [Gant chart](https://ufile.io/nywj8wd4)
