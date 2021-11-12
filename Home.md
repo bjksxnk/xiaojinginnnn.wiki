@@ -30,6 +30,8 @@ KeYi Chen| CEO | UX designer | H | L | Be familiar with Psychology, Sociology, H
 | Total |--|--|--|920$
 
 # Meeting reports
+[Meeting reports](https://sm.ms/image/XtiMLje96uWJfY4)
+
 
 # Gantt chart
 [Gant chart](https://ufile.io/nywj8wd4)
