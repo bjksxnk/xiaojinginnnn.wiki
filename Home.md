@@ -2,10 +2,10 @@ Welcome to the xiaojinglinnn wiki!
 
 ## Introduction
 This is our agile project,our group is No.17
-* Alisa
-* Michael
-* Morningstar
-* Mccree
+* Alisa（Jinglin Xiao）
+* Michael(Keyi Chen)
+* Morningstar(Jiazheng Lin)
+* Mccree(Luyan Song)
 
 ### Stakeholder register
 | Name | Title | Role | Power (H/L) | Interest (H/L)| requirement |communication|
